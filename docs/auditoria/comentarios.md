@@ -79,3 +79,9 @@ El hallazgo de mayor daño (la autoría se decide con un correo que la propia AP
 
 - Las consultas de comentarios usan parámetros (`routes:153,223,325,340,359,367,388`).
 - La web pinta nombre y cuerpo como texto, no como HTML (`Comentarios:59-70`).
+
+## Parte B
+
+1. El agente devolvió 27 hallazgos; comprobé 3 abriendo el archivo (H01, H03 y H13).
+2. No supe priorizar H13: es de los más graves, pero depende de otros hallazgos que van antes.
+3. No pude verificar si existe el «panel viejo de moderación» que menciona la semilla: si existe, H10 cambia de gravedad, y desde este repositorio no se puede confirmar ni descartar.
